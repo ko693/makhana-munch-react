@@ -708,6 +708,16 @@ function App() {
     document.title = "Makhana Munch | Crunch Healthy. Live Happy!";
   }, []);
 
+  useEffect(() => {
+  fetch("http://localhost:5000/api/products")
+    .then(response => response.json())
+    .then(data => {
+      console.log("Products from MongoDB:", data);
+    })
+    .catch(error => {
+      console.error("Backend connection error:", error);
+    });
+}, []);
   return <div dangerouslySetInnerHTML={{ __html: pageMarkup }} />;
 }
 
