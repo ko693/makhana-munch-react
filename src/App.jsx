@@ -709,7 +709,7 @@ function App() {
   }, []);
 
   useEffect(() => {
-  fetch("http://localhost:5000/api/products")
+  fetch("http://makhana-munch-react.onrender.com/api/products")
     .then(response => response.json())
     .then(data => {
       console.log("Products from MongoDB:", data);
