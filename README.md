@@ -1,16 +1,77 @@
-# React + Vite
+# Makhana Munch
+### Crunch Healthy. Live Happy!
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
+Makhana Munch is a healthy snack e-commerce project focused on roasted makhana (fox nuts) in different flavours.
 
-Currently, two official plugins are available:
+The project includes a React frontend and a Node.js/Express backend connected to MongoDB Atlas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js
+- Vite
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- HTML
+- CSS
+- JavaScript
 
-## React Compiler
+## Project Features
+- Healthy makhana product showcase
+- Multiple product flavours
+- Shopping cart functionality
+- Backend API for fetching products
+- MongoDB database integration
+- Order creation API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Live Project
+Frontend: https://makhana-munch-react.vercel.app/
 
-## Expanding the ESLint configuration
+Backend: https://makhana-munch-react.onrender.com/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Products API: https://makhana-munch-react.onrender.com/api/products
+
+## Project Structure
+- `src/` – React frontend source code
+- `public/` – Static assets
+- `backend/` – Express backend, MongoDB models and API routes
+- `package.json` – Frontend dependencies
+
+## How to Run the Project
+
+### 1. Frontend
+Install dependencies:
+
+`npm install`
+
+Start the development server:
+
+`npm run dev`
+
+### 2. Backend
+Open the backend folder:
+
+`cd backend`
+
+Install dependencies:
+
+`npm install`
+
+Create a `.env` file inside the backend folder and add:
+
+`MONGO_URI=your_mongodb_connection_string`
+
+`PORT=5000`
+
+Start the backend:
+
+`node server.js`
+
+## Database
+MongoDB Atlas is used to store product and order data.
+
+## Author
+Komal
+
+BBA Project – Makhana Munch
